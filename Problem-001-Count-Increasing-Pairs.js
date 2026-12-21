@@ -33,3 +33,5 @@ const countIncreasingPairs = (arr) => {
 
 
 console.log(countIncreasingPairs(numbers));
+
+
